@@ -1,0 +1,26 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Docker
+*.log
+elasticsearch_data/
+**/data/
+*.pid
+
+# Secrets / env
+.env
+.env.local
+.env.*.local
+
+# Node / build
+node_modules/
+dist/
+build/
+
+# Misc
+*.bak
+*.swp
+
