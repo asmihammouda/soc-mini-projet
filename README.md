@@ -1,7 +1,7 @@
 # 🛡️ Mini-Projet Big Data Frameworks — SOC de Sécurité
 
 **Auteur**: Asmi Hammouda  
-**Encadrant**: Mohamed Najeh Issaoui  
+**Encadrant**: Mr Mohamed Najeh Issaoui  
 **Année**: 2025  
 **Choix**: sujet (C)
 **Sujet**: Détection et supervision des cyberattaques via ELK Stack sujet (C)
